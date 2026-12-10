@@ -1,4 +1,5 @@
 import jax
+import jax.numpy as jnp
 
 from src.model import (init_params, count_parameters, print_parameter_breakdown,)
 
